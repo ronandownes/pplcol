@@ -1,20 +1,21 @@
 # Leaving Certificate Ordinary Level Past Papers
 
-Two independent columns, newest first. The originals are linked to the existing public `pastpapers` GitHub Pages archive instead of creating duplicate binary copies. The initial catalogue covers 138 Paper 1 and Paper 2 documents across 69 examination years. Historical papers with different labels are accessible through the full archive.
+Paper 1 and Paper 2 originals appear in separate columns, newest first. 138 originals across 69 examination years are linked from the existing Past Papers archive rather than duplicated. Other historically named papers remain in the full archive.
 
-## Teaching-solution standard
+## Worked status
 
-- Preserve the original SEC paper and every page, answer box, diagram and question number. Make a separate annotated PDF, not a reconstructed exam or extra answer pages.
-- Blue: concise worked solutions, with large legible mathematical typesetting and the shortest useful learning-intention heading. Show necessary supporting work; use the available answer space.
-- Draw directly on existing diagrams and graphs when asked. Use accurate geometric constructions, right-angle markers, labels, arcs, units, and formula references. Reuse relevant notation and diagrams from the official Formulae and Tables viewer at https://ronandownes.github.io/ft/ . The viewer uses gallery images, not a local PDF in the ft repository.
-- Keep a teaching version without marks and, where useful, a separate marked version. Green: actual SEC scales, grouped by the official marking units; red: awarded marks. Do not copy scales indiscriminately between years or add up optional questions as though all were compulsory.
-- Verify every calculation, graph, diagram, marking scale, and page overlay against the original and the corresponding published marking scheme. Render at print size before listing a complete PDF.
-- Maintain original and solution files separately. Never publish student scripts or school-specific reference files.
+| Paper | Teaching solutions | Marking notes |
+| --- | --- | --- |
+| 2026 Paper 1 | Questions 1–10 completed on original pages 4–29. Browser-generated from the selected exact original. The 32-page count and the original question sequence are preserved. | Optional green bands reproduce the SEC's published scale values for the 42 marking units; use the scheme itself for slip/credit rules. No award totals are printed. |
+| 2026 Paper 2 and older papers | Originals indexed; complete worked papers pending. | Marking schemes are linked wherever available. |
 
-## Catalogue
+Next production batch: 2026 Paper 2, then 2025–2023 Papers 1 and 2. Continue backwards in verified batches rather than listing empty sample PDFs as solutions. Check older papers for changed question choices, different document geometry, handwritten scans and absent schemes before assigning a green scale.
 
-`solutions.json` maps year/paper keys (e.g. `2026-p1`) to optional `teaching`, `marked`, and `sample` links. Only list full papers as teaching/marked solutions once all questions have been completed and checked. The 2026 Paper 1 Question 1 sample generates a separate annotated PDF from the existing original in the browser. It is not a complete paper and has not been browser-render-tested yet.
+## Per-paper checklist
 
-## GitHub Pages
+1. Confirm the paper's sitting, year, level and paper number, PDF checksum, original pages, optional questions and matching scheme.
+2. Keep the original unchanged. Use separate original worked maths, with large blue lines in available space. Draw accurately on the supplied axes and diagrams. Reference formulae rather than copying the tables booklet's design.
+3. Independently cross-check every response and mark band, including jointly marked subparts. Add a plain teaching version and (only when verified) a green-scale option. Issued full-credit-minus-one slips are a rubric instruction, not additional ordinary bands.
+4. Render every output page, check the most crowded boxes/diagrams against the original, confirm the page count, and test the user link before updating solutions.json. Keep originals and custom overlays separate; the browser reads the user's selected PDF locally and no student script belongs in the public repo.
 
-Select Settings > Pages > Deploy from a branch > main > / (root). The website is designed to work at https://ronandownes.github.io/pplcol/ .
+GitHub Pages publishes from the main branch at https://ronandownes.github.io/pplcol/ .

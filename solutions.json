@@ -1,5 +1,6 @@
 {
   "2026-p1": {
-    "sample": "./solutions/2026-p1-q1.html"
+    "teaching": "./solutions/2026-p1.html",
+    "marked": "./solutions/2026-p1.html?marks=1"
   }
 }
