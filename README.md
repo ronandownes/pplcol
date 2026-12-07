@@ -7,9 +7,10 @@ Paper 1 and Paper 2 originals appear in separate columns, newest first. 138 orig
 | Paper | Teaching solutions | Marking notes |
 | --- | --- | --- |
 | 2026 Paper 1 | Questions 1–10 completed on original pages 4–29. Browser-generated from the selected exact original. The 32-page count and the original question sequence are preserved. | Optional green bands reproduce the SEC's published scale values for the 42 marking units; use the scheme itself for slip/credit rules. No award totals are printed. |
-| 2026 Paper 2 and older papers | Originals indexed; complete worked papers pending. | Marking schemes are linked wherever available. |
+| 2026 Paper 2 | Questions 1–10 completed on original pages 4–29, including Venn diagrams, graphs and geometric constructions. Original 32 pages preserved. | Optional green bands reproduce the SEC's 45 marking-unit scales. |
+| 2025 and older papers | Originals indexed; complete worked papers pending. | Marking schemes are linked wherever available. |
 
-Next production batch: 2026 Paper 2, then 2025–2023 Papers 1 and 2. Continue backwards in verified batches rather than listing empty sample PDFs as solutions. Check older papers for changed question choices, different document geometry, handwritten scans and absent schemes before assigning a green scale.
+Next production batch: 2025–2023 Papers 1 and 2. Continue backwards in verified batches rather than listing empty sample PDFs as solutions. Check older papers for changed question choices, different document geometry, handwritten scans and absent schemes before assigning a green scale.
 
 ## Per-paper checklist
 

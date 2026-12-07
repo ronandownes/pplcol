@@ -2,5 +2,9 @@
   "2026-p1": {
     "teaching": "./solutions/2026-p1.html",
     "marked": "./solutions/2026-p1.html?marks=1"
+  },
+  "2026-p2": {
+    "teaching": "./solutions/2026-p2.html",
+    "marked": "./solutions/2026-p2.html?marks=1"
   }
 }
