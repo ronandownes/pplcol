@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>2026 Paper 1 — Question 1 teaching sample</title><style>
+*{box-sizing:border-box}body{font:15px/1.5 system-ui,sans-serif;margin:0;color:#173039;background:#f2f6f7}main{max-width:1000px;margin:auto;padding:16px}h1{font-size:clamp(23px,4vw,32px);line-height:1.15}p{max-width:75ch}a{color:#174e94}button,a.action{display:inline-block;font:inherit;border:1px solid #bacbd1;background:#fff;border-radius:8px;padding:12px 15px;color:#174e94;text-decoration:none;cursor:pointer;margin:3px 4px 3px 0}button:disabled{opacity:.5;cursor:default}#preview{width:100%;height:72dvh;border:1px solid #cad7db;background:#fff;margin-top:12px}#preview[hidden]{display:none}.blue{color:#123d9b}.green{color:#23723a}.red{color:#b32b25}small{color:#607277}button:focus-visible,a:focus-visible{outline:3px solid #137cb4;outline-offset:3px}</style>
+<script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script></head><body><main><a href="../">← Back to papers</a><h1>2026 · Paper 1 · Question 1</h1><p>Teaching sample only — Question 1 is completed; all other questions remain blank. The original paper is retained, including all pages. The marked version uses the actual 2026 SEC scales; a mark of one below full credit is available only under the published slip rules.</p><p><strong class="blue">Blue:</strong> teaching solutions · <strong class="green">Green:</strong> permitted score scales · <strong class="red">Red:</strong> marks awarded</p><button id="teach">Generate teaching sample PDF</button><button id="mark">Generate marked sample PDF</button><a href="/pastpapers/documents/lc-maths/2026-ordinary-paper-1-654bc1d7.pdf" class="action" target="_blank" rel="noopener">Original paper</a><a href="https://examsfirst-papers.pages.dev/lc-maths/2026/OL/pall/marking_scheme_EN.pdf#page=7" class="action" target="_blank" rel="noopener">SEC scheme · Q1</a><a href="/ft/#page=30" class="action" target="_blank" rel="noopener">Formulae &amp; Tables · p. 30</a><p id="status" role="status">Choose a version to generate the PDF directly from the original paper.</p><a id="download" class="action" hidden>Download PDF</a><a id="open" class="action" target="_blank" rel="noopener" hidden>Open PDF</a><iframe id="preview" title="Generated PDF preview" hidden></iframe></main><script>
+const original='/pastpapers/documents/lc-maths/2026-ordinary-paper-1-654bc1d7.pdf';let oldUrl;
+async function generate(marked){
+const status=document.getElementById('status'),buttons=[document.getElementById('teach'),document.getElementById('mark')];buttons.forEach(b=>b.disabled=true);status.textContent='Generating from the original PDF…';
+try{
+if(!window.PDFLib)throw Error('PDF generation library did not load.');
+const response=await fetch(original);if(!response.ok)throw Error('Original PDF unavailable: '+response.status);
+const {PDFDocument,StandardFonts,rgb}=PDFLib;const pdf=await PDFDocument.load(await response.arrayBuffer());if(pdf.getPageCount()!==32)throw Error('Unexpected original paper length; annotation stopped.');
+const font=await pdf.embedFont(StandardFonts.TimesRoman),bold=await pdf.embedFont(StandardFonts.HelveticaBold);
+const blue=rgb(.06,.19,.68),green=rgb(.08,.43,.20),red=rgb(.76,.08,.08);
+function line(p,t,x,y,size=17,colour=blue,f=font){const w=p.getWidth(),h=p.getHeight();p.drawText(t,{x:x*w/1024,y:h-y*h/1448,size:size*w/595.28,font:f,color:colour})}
+function heading(p,t,x,y){line(p,t,x,y,13,blue,bold)}
+function scale(p,t,y){if(marked)line(p,t,615,y,11,green,bold)}
+function score(p,t,y){if(marked)line(p,t,835,y,20,red,bold)}
+const p4=pdf.getPage(3),p5=pdf.getPage(4);
+// Coordinates follow the printed answer rectangles, normalised against the SEC A4 page.
+heading(p4,'Increase by 12%: multiplier 1.12',165,400);
+scale(p4,'10C: 0, 4, 7, 10',402);
+line(p4,'Lunch before charge = 34.60 + 28.90 = €63.50',165,450,17);
+line(p4,'Service charge = 63.50 × 0.12 = €7.62',165,490,17);
+line(p4,'Total = 63.50 × 1.12 = €71.12',165,540,19);
+score(p4,'10',580);
+heading(p4,'Find 18% of the original price',165,763);
+scale(p4,'(i) and (ii): 10D',764);
+line(p4,'22,600 × 0.18 = €4,068',165,823,20);
+heading(p4,'Decrease by 18%: multiplier 0.82',165,969);
+scale(p4,'0, 3, 5, 8, 10',970);
+line(p4,'Remaining percentage = 100% - 18% = 82%',165,1017,17);
+line(p4,'Value after two years = 22,600 × (0.82)²',165,1059,17);
+line(p4,'= €15,196.24',165,1104,20);
+score(p4,'10',1148);
+heading(p5,'Find the annual depreciation rate',165,381);
+scale(p5,'10C: 0, 4, 7, 10',383);
+line(p5,'F = P(1 - k/100)²',185,451,21);
+line(p5,'20,230 = 28,000(1 - k/100)²',185,519,21);
+line(p5,'(1 - k/100)² = 20,230 / 28,000',185,587,21);
+line(p5,'(1 - k/100)² = 0.7225',185,655,21);
+line(p5,'1 - k/100 = 0.85',185,723,21);
+line(p5,'k/100 = 0.15',185,791,21);
+line(p5,'k = 15%',185,859,24);
+line(p5,'Check: 28,000 × (0.85)² = €20,230',185,930,17);
+score(p5,'10',985);
+pdf.setTitle('2026 LC Maths OL Paper 1 - Question 1 '+(marked?'marked':'teaching')+' sample');
+const bytes=await pdf.save(),url=URL.createObjectURL(new Blob([bytes],{type:'application/pdf'}));if(oldUrl)URL.revokeObjectURL(oldUrl);oldUrl=url;
+const d=document.getElementById('download'),o=document.getElementById('open'),v=document.getElementById('preview');d.href=url;d.download='2026-LC-OL-P1-Q1-'+(marked?'marked':'teaching')+'-sample.pdf';d.hidden=false;o.href=url+'#page=4';o.hidden=false;
+if(!matchMedia('(pointer:coarse)').matches){v.src=url+'#page=4';v.hidden=false;}status.textContent='PDF generated. Question 1 only; original page count retained.';
+}catch(e){status.textContent='Could not generate the PDF: '+e.message;}finally{buttons.forEach(b=>b.disabled=false);}
+}
+document.getElementById('teach').onclick=()=>generate(false);document.getElementById('mark').onclick=()=>generate(true);
+</script></body></html>
