@@ -18,5 +18,17 @@
   },
   "2024-p2": {
     "teaching": "./solutions/worked.html?paper=2024-p2"
+  },
+  "2022-p1": {
+    "teaching": "./solutions/worked.html?paper=2022-p1"
+  },
+  "2022-p2": {
+    "teaching": "./solutions/worked.html?paper=2022-p2"
+  },
+  "2023-p2": {
+    "teaching": "./solutions/worked.html?paper=2023-p2"
+  },
+  "2023-p1": {
+    "teaching": "./solutions/worked.html?paper=2023-p1"
   }
 }
