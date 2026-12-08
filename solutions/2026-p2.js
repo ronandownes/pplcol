@@ -37,12 +37,17 @@ if(typeof document!=='undefined'){
  if(new URLSearchParams(location.search).get('marks')==='1')scales.checked=true;
  form.addEventListener('submit',async e=>{
   e.preventDefault();
-  if(!file.files[0]){status.textContent='Choose the original PDF first.';return;}
   build.disabled=true;download.hidden=view.hidden=preview.hidden=true;
   status.textContent='Checking the original paper…';
   try {
    if(!window.PDFLib)throw Error('The PDF engine did not load. Reload the page and try again.');
-   const bytes=await file.files[0].arrayBuffer();
+   let bytes;
+   if(file.files[0]) bytes=await file.files[0].arrayBuffer();
+   else {
+    const response=await fetch(byId('original-paper').href);
+    if(!response.ok) throw Error('Could not load the original from the archive. Reload or choose a local copy.');
+    bytes=await response.arrayBuffer();
+   }
    const hash=[...new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))].map(x=>x.toString(16).padStart(2,'0')).join('');
    if(hash!==paperHash)throw Error('This file is not the exact 2026 Ordinary Level Paper 2 used for these positions. Use the original linked above.');
    const marks=scales.checked; status.textContent='Adding the worked solutions on this device…';
