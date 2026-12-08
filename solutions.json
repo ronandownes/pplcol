@@ -9,5 +9,14 @@
   },
   "2025-p1": {
     "teaching": "./solutions/worked.html?paper=2025-p1"
+  },
+  "2025-p2": {
+    "teaching": "./solutions/worked.html?paper=2025-p2"
+  },
+  "2024-p1": {
+    "teaching": "./solutions/worked.html?paper=2024-p1"
+  },
+  "2024-p2": {
+    "teaching": "./solutions/worked.html?paper=2024-p2"
   }
 }
