@@ -48,5 +48,17 @@
   },
   "2020-p1": {
     "teaching": "./solutions/worked.html?paper=2020-p1"
+  },
+  "2018-p2": {
+    "teaching": "./solutions/worked.html?paper=2018-p2"
+  },
+  "2018-p1": {
+    "teaching": "./solutions/worked.html?paper=2018-p1"
+  },
+  "2017-p1": {
+    "teaching": "./solutions/worked.html?paper=2017-p1"
+  },
+  "2017-p2": {
+    "teaching": "./solutions/worked.html?paper=2017-p2"
   }
 }
