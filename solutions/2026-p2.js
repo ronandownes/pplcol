@@ -42,7 +42,7 @@ if(typeof document!=='undefined'){
    const bytes=await response.arrayBuffer();
    const hash=[...new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))].map(x=>x.toString(16).padStart(2,'0')).join('');
    if(hash!==paperHash)throw Error('This file is not the exact 2026 Ordinary Level Paper 2 used for these positions. Use the original linked above.');
-   const marks=true; status.textContent='Adding the worked solutions on this device…';
+   const marks=new URLSearchParams(location.search).get('blue')!=='1'; status.textContent='Adding the worked solutions on this device…';
    const output=await makeCopy(bytes,marks,window.PDFLib);
    if(window.parent!==window&&new URLSearchParams(location.search).has('handoff')){window.parent.postMessage({type:'well-connected-worked-pdf',pdf:new Blob([output],{type:'application/pdf'}),page:4},location.origin);return;}
    const current=URL.createObjectURL(new Blob([output],{type:'application/pdf'}));
