@@ -60,5 +60,23 @@
   },
   "2017-p2": {
     "teaching": "./solutions/worked.html?paper=2017-p2"
+  },
+  "2016-p1": {
+    "teaching": "./solutions/worked.html?paper=2016-p1"
+  },
+  "2014-p2": {
+    "teaching": "./solutions/worked.html?paper=2014-p2"
+  },
+  "2015-p2": {
+    "teaching": "./solutions/worked.html?paper=2015-p2"
+  },
+  "2016-p2": {
+    "teaching": "./solutions/worked.html?paper=2016-p2"
+  },
+  "2015-p1": {
+    "teaching": "./solutions/worked.html?paper=2015-p1"
+  },
+  "2014-p1": {
+    "teaching": "./solutions/worked.html?paper=2014-p1"
   }
 }
