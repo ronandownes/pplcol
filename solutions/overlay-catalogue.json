@@ -832,5 +832,36 @@
       18,
       19
     ]
+  },
+  "2011-p1": {
+    "year": 2011,
+    "paper": 1,
+    "original": "/pastpapers/documents/lc-maths/2011-18584915e1507406.pdf",
+    "overlay": "./2011-p1-overlay.pdf",
+    "sha256": "18584915e15074062f0a225445ff9eaf69dba4f59de153132d9b139a573a73a3",
+    "pageCount": 8,
+    "workedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "2011-p2": {
+    "year": 2011,
+    "paper": 2,
+    "original": "/pastpapers/documents/lc-maths/2011-ea6d881eaa63e040.pdf",
+    "overlay": "./2011-p2-overlay.pdf",
+    "sha256": "ea6d881eaa63e040a8d6091e0415147a488468363738af0fe92ce5eb73aacdc0",
+    "pageCount": 12,
+    "workedPages": [
+      10,
+      11,
+      12
+    ]
   }
 }
