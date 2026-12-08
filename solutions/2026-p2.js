@@ -32,32 +32,23 @@ async function makeCopy(bytes, marked, library) {
 }
 if(typeof document!=='undefined'){
  const byId=id=>document.getElementById(id);
- const file=byId('paper'), form=byId('form'), status=byId('status'), download=byId('download'), preview=byId('preview'), view=byId('view'), scales=byId('scales'), build=byId('build');
- let current;
- if(new URLSearchParams(location.search).get('marks')==='1')scales.checked=true;
- form.addEventListener('submit',async e=>{
-  e.preventDefault();
-  build.disabled=true;download.hidden=view.hidden=preview.hidden=true;
+ const status=byId('status'), download=byId('download'), preview=byId('preview'), view=byId('view');
+ (async()=>{
   status.textContent='Checking the original paper…';
   try {
    if(!window.PDFLib)throw Error('The PDF engine did not load. Reload the page and try again.');
-   let bytes;
-   if(file.files[0]) bytes=await file.files[0].arrayBuffer();
-   else {
-    const response=await fetch(byId('original-paper').href);
-    if(!response.ok) throw Error('Could not load the original from the archive. Reload or choose a local copy.');
-    bytes=await response.arrayBuffer();
-   }
+   const response=await fetch(byId('original-paper').href);
+   if(!response.ok) throw Error('Could not load the original paper. Try refreshing.');
+   const bytes=await response.arrayBuffer();
    const hash=[...new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))].map(x=>x.toString(16).padStart(2,'0')).join('');
    if(hash!==paperHash)throw Error('This file is not the exact 2026 Ordinary Level Paper 2 used for these positions. Use the original linked above.');
-   const marks=scales.checked; status.textContent='Adding the worked solutions on this device…';
+   const marks=true; status.textContent='Adding the worked solutions on this device…';
    const output=await makeCopy(bytes,marks,window.PDFLib);
-   if(current)URL.revokeObjectURL(current);
-   current=URL.createObjectURL(new Blob([output],{type:'application/pdf'}));
+   const current=URL.createObjectURL(new Blob([output],{type:'application/pdf'}));
    download.href=current;download.download='LC-2026-Ordinary-Paper-2-'+(marks?'Solutions-with-Marks':'Teaching-Solutions')+'.pdf';download.hidden=false;
    view.href=current+'#page=4';view.hidden=false;
-   if(!window.matchMedia('(pointer:coarse)').matches){preview.src=view.href;preview.hidden=false;}
+   if(window.matchMedia('(pointer:coarse)').matches){location.replace(view.href);}else{preview.src=view.href;preview.hidden=false;}
    status.textContent='Ready. All ten questions are worked; the original 32 pages are retained.';
-  }catch(err){status.textContent=err.message;}finally{build.disabled=false;}
- });
+  }catch(err){status.textContent=err.message;}
+ })();
 }
