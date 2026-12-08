@@ -44,11 +44,12 @@ if(typeof document!=='undefined'){
    if(hash!==paperHash)throw Error('This file is not the exact 2026 Ordinary Level Paper 2 used for these positions. Use the original linked above.');
    const marks=true; status.textContent='Adding the worked solutions on this device…';
    const output=await makeCopy(bytes,marks,window.PDFLib);
+   if(window.parent!==window&&new URLSearchParams(location.search).has('handoff')){window.parent.postMessage({type:'well-connected-worked-pdf',pdf:new Blob([output],{type:'application/pdf'}),page:4},location.origin);return;}
    const current=URL.createObjectURL(new Blob([output],{type:'application/pdf'}));
    download.href=current;download.download='LC-2026-Ordinary-Paper-2-'+(marks?'Solutions-with-Marks':'Teaching-Solutions')+'.pdf';download.hidden=false;
    view.href=current+'#page=4';view.hidden=false;
-   if(window.matchMedia('(pointer:coarse)').matches){location.replace(view.href);}else{preview.src=view.href;preview.hidden=false;}
+   if(new URLSearchParams(location.search).has('direct')||window.matchMedia('(pointer:coarse)').matches){location.replace(view.href);}else{preview.src=view.href;preview.hidden=false;}
    status.textContent='Ready. All ten questions are worked; the original 32 pages are retained.';
-  }catch(err){status.textContent=err.message;}
+  }catch(err){status.textContent=err.message;if(window.parent!==window&&new URLSearchParams(location.search).has('handoff'))window.parent.postMessage({type:'well-connected-worked-pdf',error:true},location.origin);}
  })();
 }
