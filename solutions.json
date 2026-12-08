@@ -78,5 +78,17 @@
   },
   "2014-p1": {
     "teaching": "./solutions/worked.html?paper=2014-p1"
+  },
+  "2012-p1": {
+    "teaching": "./solutions/worked.html?paper=2012-p1"
+  },
+  "2013-p1": {
+    "teaching": "./solutions/worked.html?paper=2013-p1"
+  },
+  "2013-p2": {
+    "teaching": "./solutions/worked.html?paper=2013-p2"
+  },
+  "2012-p2": {
+    "teaching": "./solutions/worked.html?paper=2012-p2"
   }
 }

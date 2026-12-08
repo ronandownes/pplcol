@@ -742,5 +742,95 @@
       15,
       16
     ]
+  },
+  "2012-p1": {
+    "year": 2012,
+    "paper": 1,
+    "original": "/pastpapers/documents/lc-maths/2012-d74bdb89dff343ca.pdf",
+    "overlay": "./2012-p1-overlay.pdf",
+    "sha256": "d74bdb89dff343ca00bf9c7ba01137502567e0e61ab8a39be6b5cdad36e89aa3",
+    "pageCount": 8,
+    "workedPages": [
+      1,
+      6,
+      7,
+      8
+    ]
+  },
+  "2013-p1": {
+    "year": 2013,
+    "paper": 1,
+    "original": "/pastpapers/documents/lc-maths/2013-16e56e945f78cad4.pdf",
+    "overlay": "./2013-p1-overlay.pdf",
+    "sha256": "16e56e945f78cad47a24068ea0e10966e2ca4e25f4008e68580cf07b4017aa8b",
+    "pageCount": 16,
+    "workedPages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ]
+  },
+  "2013-p2": {
+    "year": 2013,
+    "paper": 2,
+    "original": "/pastpapers/documents/lc-maths/2013-c86dc2625fdfb3f9.pdf",
+    "overlay": "./2013-p2-overlay.pdf",
+    "sha256": "c86dc2625fdfb3f94aebf825fdb5f98b4cbed045756e09277480cc33d26060a7",
+    "pageCount": 20,
+    "workedPages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ]
+  },
+  "2012-p2": {
+    "year": 2012,
+    "paper": 2,
+    "original": "/pastpapers/documents/lc-maths/2012-47c0ff2c6be7913b.pdf",
+    "overlay": "./2012-p2-overlay.pdf",
+    "sha256": "47c0ff2c6be7913b56a5860df7f1c4c45cb46eadb6c4669534f709fa2327a15a",
+    "pageCount": 20,
+    "workedPages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ]
   }
 }
