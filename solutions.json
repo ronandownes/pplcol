@@ -16,10 +16,12 @@
     "marked": "./solutions/worked.html?paper=2025-p2&marks=1"
   },
   "2024-p1": {
-    "teaching": "./solutions/worked.html?paper=2024-p1"
+    "teaching": "./solutions/worked.html?paper=2024-p1",
+    "marked": "./solutions/worked.html?paper=2024-p1&marks=1"
   },
   "2024-p2": {
-    "teaching": "./solutions/worked.html?paper=2024-p2"
+    "teaching": "./solutions/worked.html?paper=2024-p2",
+    "marked": "./solutions/worked.html?paper=2024-p2&marks=1"
   },
   "2022-p1": {
     "teaching": "./solutions/worked.html?paper=2022-p1"
