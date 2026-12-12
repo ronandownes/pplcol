@@ -980,5 +980,31 @@
       11,
       12
     ]
+  },
+  "2010-p1": {
+    "year": 2010,
+    "paper": 1,
+    "original": "/pastpapers/documents/lc-maths/2010-60ccb68734490036.pdf",
+    "overlay": "./2010-p1-overlay.pdf",
+    "sha256": "60ccb687344900365668df1048d8ff3ad0b49d71638199ccbc3b66544fbdc0fb",
+    "pageCount": 8,
+    "workedPages": [
+      6,
+      7,
+      8
+    ]
+  },
+  "2010-p2": {
+    "year": 2010,
+    "paper": 2,
+    "original": "/pastpapers/documents/lc-maths/2010-d2b7007bd828b6f9.pdf",
+    "overlay": "./2010-p2-overlay.pdf",
+    "sha256": "d2b7007bd828b6f9975f68bafeaeda008a251eba7373a5de252fbd504ecec186",
+    "pageCount": 12,
+    "workedPages": [
+      10,
+      11,
+      12
+    ]
   }
 }
