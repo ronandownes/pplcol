@@ -106,5 +106,11 @@
   },
   "2010-p2": {
     "teaching": "./solutions/worked.html?paper=2010-p2"
+  },
+  "2009-p1": {
+    "teaching": "./solutions/worked.html?paper=2009-p1"
+  },
+  "2009-p2": {
+    "teaching": "./solutions/worked.html?paper=2009-p2"
   }
 }
