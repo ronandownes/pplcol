@@ -118,5 +118,11 @@
   },
   "2008-p2": {
     "teaching": "./solutions/worked.html?paper=2008-p2"
+  },
+  "2007-p1": {
+    "teaching": "./solutions/worked.html?paper=2007-p1"
+  },
+  "2007-p2": {
+    "teaching": "./solutions/worked.html?paper=2007-p2"
   }
 }
