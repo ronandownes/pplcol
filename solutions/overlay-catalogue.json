@@ -1087,5 +1087,34 @@
       7,
       9
     ]
+  },
+  "2006-p1": {
+    "year": 2006,
+    "paper": 1,
+    "original": "/pastpapers/documents/lc-maths/2006-330e658349c2de8f.pdf",
+    "overlay": "./2006-p1-overlay.pdf",
+    "sha256": "330e658349c2de8f55424b01af09cb2ac9de416e8e7f2749b4c223afc59d39b5",
+    "pageCount": 8,
+    "workedPages": [
+      7,
+      8
+    ]
+  },
+  "2006-p2": {
+    "year": 2006,
+    "paper": 2,
+    "original": "/pastpapers/documents/lc-maths/2006-b17aaaef4258d47b.pdf",
+    "overlay": "./2006-p2-overlay.pdf",
+    "sha256": "b17aaaef4258d47b7d925a4f70f83479478ef19a49e5dd6c1e395204b57ec6a3",
+    "pageCount": 7,
+    "workedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
   }
 }
