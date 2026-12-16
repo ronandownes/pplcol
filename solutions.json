@@ -30,12 +30,12 @@
     "teaching": "./solutions/worked.html?paper=2022-p2"
   },
   "2023-p2": {
-    "teaching": "./solutions/worked.html?paper=2023-p2",
-    "marked": "./solutions/worked.html?paper=2023-p2&marks=1"
+    "teaching": "./solutions/worked.html?paper=2023-p2&rev=20261216",
+    "marked": "./solutions/worked.html?paper=2023-p2&marks=1&rev=20261216"
   },
   "2023-p1": {
-    "teaching": "./solutions/worked.html?paper=2023-p1",
-    "marked": "./solutions/worked.html?paper=2023-p1&marks=1"
+    "teaching": "./solutions/worked.html?paper=2023-p1&rev=20261216",
+    "marked": "./solutions/worked.html?paper=2023-p1&marks=1&rev=20261216"
   },
   "2020-p2": {
     "teaching": "./solutions/worked.html?paper=2020-p2"
