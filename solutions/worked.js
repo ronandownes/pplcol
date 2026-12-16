@@ -4,10 +4,17 @@ const status=byId('status'), download=byId('download'), view=byId('view'), previ
 const query=new URLSearchParams(location.search);
 const key=query.get('paper');
 let record,url;
-async function get(path,kind){const r=await fetch(path);if(!r.ok)throw Error('Could not load '+kind+'. Please try again.');return r;}
+async function get(path,kind,options){const r=await fetch(path,options);if(!r.ok)throw Error('Could not load '+kind+'. Please try again.');return r;}
 async function load(){try{
  if(!/^\d{4}-p[12]$/.test(key||''))throw Error('Select a worked paper from the catalogue.');
- const data=await get('./overlay-catalogue.json','the paper catalogue').then(r=>r.json());record=data[key];
+ const catalogue='./overlay-catalogue.json?v=5561470';
+ const fresh={cache:'no-cache'};
+ const marked=query.get('marks')==='1'&&!query.has('blue');
+ let data=await get(catalogue,'the paper catalogue',fresh).then(r=>r.json());record=data[key];
+ // The listing and renderer manifest can be cached independently immediately after publication.
+ if(!record||(marked&&!record.marksOverlay)){
+  data=await get(catalogue+'&refresh='+Date.now(),'the refreshed paper catalogue',fresh).then(r=>r.json());record=data[key];
+ }
  if(!record)throw Error('A complete worked version is not available yet.');
  const name=record.year+' · Paper '+record.paper+' · Ordinary Level';
  byId('title').textContent=name; document.title=name+' | Worked solutions'; const original=byId('original');original.href=record.original;original.hidden=false;await openPaper();
