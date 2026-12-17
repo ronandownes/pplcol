@@ -1221,5 +1221,30 @@
       6,
       7
     ]
+  },
+  "2005-p1": {
+    "year": 2005,
+    "paper": 1,
+    "original": "/pastpapers/documents/lc-maths/2005-04622146e9f0d24d.pdf",
+    "overlay": "./2005-p1-overlay.pdf",
+    "sha256": "04622146e9f0d24da08ba609e14e3930724bf90ef55a30ef7cdbda35e849eba7",
+    "pageCount": 6,
+    "workedPages": [
+      6
+    ]
+  },
+  "2005-p2": {
+    "year": 2005,
+    "paper": 2,
+    "original": "/pastpapers/documents/lc-maths/2005-8be740817f0a340b.pdf",
+    "overlay": "./2005-p2-overlay.pdf",
+    "sha256": "8be740817f0a340ba39f0af076382a5e31a6e6817b8d4741b02dd4a08b0a9f8f",
+    "pageCount": 12,
+    "workedPages": [
+      9,
+      10,
+      11,
+      12
+    ]
   }
 }
