@@ -585,6 +585,32 @@
       24,
       25,
       26
+    ],
+    "marksOverlay": "./2021-p2-marks-overlay.pdf",
+    "markedPages": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
     ]
   },
   "2019-p1": {
@@ -656,6 +682,31 @@
     "sha256": "33c26c58dc603b145a6b81b50d9cbdef7d3e959797fac492d149f3f1489da31a",
     "pageCount": 28,
     "workedPages": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "marksOverlay": "./2021-p1-marks-overlay.pdf",
+    "markedPages": [
       4,
       5,
       6,
@@ -1231,6 +1282,30 @@
     "pageCount": 12,
     "workedPages": [
       9,
+      10,
+      11,
+      12
+    ]
+  },
+  "2004-p1": {
+    "year": 2004,
+    "paper": 1,
+    "original": "/pastpapers/documents/lc-maths/2004-7d1b7084ee3b9823.pdf",
+    "overlay": "./2004-p1-overlay.pdf",
+    "sha256": "7d1b7084ee3b9823d301ca6d36e62694498b23d024872bc1abf797fc4405672c",
+    "pageCount": 6,
+    "workedPages": [
+      6
+    ]
+  },
+  "2004-p2": {
+    "year": 2004,
+    "paper": 2,
+    "original": "/pastpapers/documents/lc-maths/2004-a5cad333bcce7ad7.pdf",
+    "overlay": "./2004-p2-overlay.pdf",
+    "sha256": "a5cad333bcce7ad7440145b972aead1f437efae8f59e090c5d0e7bf8a8b1183c",
+    "pageCount": 12,
+    "workedPages": [
       10,
       11,
       12
