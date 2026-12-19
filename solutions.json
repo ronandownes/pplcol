@@ -40,7 +40,8 @@
     "marked": "./solutions/worked.html?paper=2023-p1&marks=1&rev=20261216"
   },
   "2020-p2": {
-    "teaching": "./solutions/worked.html?paper=2020-p2"
+    "teaching": "./solutions/worked.html?paper=2020-p2",
+    "marked": "./solutions/worked.html?paper=2020-p2&marks=1"
   },
   "2021-p2": {
     "teaching": "./solutions/worked.html?paper=2021-p2",
@@ -57,7 +58,8 @@
     "marked": "./solutions/worked.html?paper=2021-p1&marks=1&rev=20261218"
   },
   "2020-p1": {
-    "teaching": "./solutions/worked.html?paper=2020-p1"
+    "teaching": "./solutions/worked.html?paper=2020-p1",
+    "marked": "./solutions/worked.html?paper=2020-p1&marks=1"
   },
   "2018-p2": {
     "teaching": "./solutions/worked.html?paper=2018-p2"
