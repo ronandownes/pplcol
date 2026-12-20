@@ -1426,5 +1426,22 @@
     "workedPages": [
       6
     ]
+  },
+  "2003-p2": {
+    "year": 2003,
+    "paper": 2,
+    "original": "/pastpapers/documents/lc-maths/2003-7a18c40b430c85f1.pdf",
+    "overlay": "./2003-p2-overlay.pdf",
+    "sha256": "7a18c40b430c85f1165900684ca903f5ba804bd3b2b5a8d9a55918fe1d8ab0d3",
+    "pageCount": 8,
+    "workedPages": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8
+    ]
   }
 }
