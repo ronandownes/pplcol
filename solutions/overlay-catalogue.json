@@ -1416,17 +1416,6 @@
       6
     ]
   },
-  "2005-p1": {
-    "year": 2005,
-    "paper": 1,
-    "original": "/pastpapers/documents/lc-maths/2005-04622146e9f0d24d.pdf",
-    "overlay": "./2005-p1-overlay.pdf",
-    "sha256": "04622146e9f0d24da08ba609e14e3930724bf90ef55a30ef7cdbda35e849eba7",
-    "pageCount": 6,
-    "workedPages": [
-      6
-    ]
-  },
   "2003-p2": {
     "year": 2003,
     "paper": 2,
